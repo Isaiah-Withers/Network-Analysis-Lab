@@ -58,6 +58,8 @@ All testing was performed on my own network for educational purposes.
 
 ### 1. Creating and Configuring a Persistent Kali Linux Live USB
 
+I dive a bit deeper into this process and provide a step-by-step tutorial on how to replicate it in my [Kali-Linux-Persistent-Live-USB-Deployment](https://github.com/Isaiah-Withers/Kali-Linux-Persistent-Live-USB-Deployment) project/repository.
+
 I started by creating a bootable Kali Linux USB using Rufus.
 
 I chose to use the Live USB option with persistence because I wanted to avoid installing Kali on my computer's internal storage while still being able to save my files, settings, and progress between sessions.
